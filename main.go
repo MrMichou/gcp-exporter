@@ -60,6 +60,7 @@ const (
 	</head>
 	<body>
 		<h2>Google Cloud Platform Resources Exporter</h2>
+		<p><strong>Bienvenue!</strong> Cet exportateur collecte et expose les métriques de vos ressources Google Cloud Platform pour Prometheus.</p>
 		<ul>
 			<li><a href="{{.MetricsPath}}">metrics</a></li>
 			<li><a href="/healthz">healthz</a></li>
